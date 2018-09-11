@@ -1,0 +1,2 @@
+# C# Space Invader
+This project shows my skill in using C# to create a 2D game. The project was based on a task we had in programming class. It encompasses sprites, lists, classes, save files and a highscore system. It was great fun to work with, and i learnt a lot along the way.
