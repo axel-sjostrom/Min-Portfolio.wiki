@@ -1,0 +1,2 @@
+# SVG image
+Using vector graphics is important today. And image was made in Adobe Illustrator, in an attempt to train myself in the art of SVG. It really isn't much, but it's the level of what i can do in Adobe Illustrator right now.
