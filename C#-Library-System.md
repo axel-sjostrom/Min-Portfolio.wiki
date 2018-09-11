@@ -1,0 +1,2 @@
+# C# Library System
+This library system is a basic example of what you can do with classes and a constructor in C#. The textual interface I believe is a great way to start off in programming, and in our programming course, this project was the climax of that. It contains things from lists to methods, and was all in all a great experience in the progress of learning C#. 
