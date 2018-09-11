@@ -1,0 +1,2 @@
+# Laboration Report
+It may seem unfitting that this is found here, but the reason for it is simple: it uses an Excel fuction to adapt a graphic line from acquired data. It was difficult at first, but I believe it gave me an idea of what you can do with Excel.
