@@ -1,0 +1,2 @@
+# JavaScript Page
+This very simple JavaScript page is using a simple script to show the weekday, time, and pick a proverb from an array. This was made a long time ago, and I don't remeber all the specifics of JavaScript with my main language being C#. However, I remember being very happy with the result, and thus it deserves to be here.
